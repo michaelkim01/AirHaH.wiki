@@ -6,4 +6,13 @@ Webpage will be set up as follows:
     * `Footer`
 
 The following routes will render the main components:
-
+* `/login`
+  * `SessionForm`  
+* `/signup`
+  * `SessionForm`  
+* `/search`  
+  * `SearchForm`  
+* `/housings/new`  
+  * `HousingForm`  
+* `/housings/:housingId`  
+  * `HousingShow` 
