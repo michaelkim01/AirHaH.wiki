@@ -1,0 +1,9 @@
+# Frontend Routes
+Webpage will be set up as follows:
+* `Root`
+  * `App`
+    * (main components)
+    * `Footer`
+
+The following routes will render the main components:
+
