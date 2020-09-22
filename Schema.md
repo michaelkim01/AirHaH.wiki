@@ -4,7 +4,7 @@
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
 | email           | string    | not null, indexed, unique |
-| phone_num       | string    | not null, indexed, unique |
+| birthdate       | integer   | not null, indexed         |
 | first_name      | string    | not null                  |
 | last_name       | string    | not null                  |
 | password_digest | string    | not null                  |
