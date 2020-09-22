@@ -1,7 +1,6 @@
 Welcome to the AirHaH wiki!
 
 # AirHaH Design Documents
-***
 AirHaH Live
 
 * MVPs
