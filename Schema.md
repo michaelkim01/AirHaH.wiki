@@ -34,7 +34,6 @@
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
-| date        | integer   | not null, unique to housing_id |
 | housing_id  | integer   | not null, indexed, foreign key |
 | guest_id    | integer   | not null, indexed, foreign key |
 | start_date  | integer   | not null, indexed              |
