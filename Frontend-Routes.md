@@ -5,11 +5,7 @@ Webpage will be set up as follows:
     * (main components)
     * `Footer`
 
-The following routes will render the main components:
-* `/login`
-  * `SessionForm`  
-* `/signup`
-  * `SessionForm`  
+The following routes will render the main components: 
 * `/search`  
   * `SearchForm`  
 * `/housings/new`  
