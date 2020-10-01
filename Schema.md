@@ -47,8 +47,10 @@
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | body        | string    | not null                       |
-| author_id   | integer   | not null, indexed, foreign key |
+| **author_id | integer   | not null, indexed, foreign key |
 | housing_id  | integer   | not null, indexed, foreign key |
 | rating      | integer   | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
+
+**author of review should be unique per housing
