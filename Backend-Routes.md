@@ -9,9 +9,6 @@
 ### `housings`
 * `GET /api/housings` - returns relevant housings (filtered by `data`/`params`)
 * `GET /api/housings/:id` - returns housing post
-* `POST /api/housings` - creates a housing post
-* `PATCH /api/housings/:id` - edit a housing post
-* `DELETE /api/housings/:id` - remove a housing post
 ### `reviews`
 * `GET /api/housings/:housing_id/reviews` - returns all reviews of housing
 * `POST /api/housings/:housing_id/reviews` - creates a review
